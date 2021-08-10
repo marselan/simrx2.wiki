@@ -9,7 +9,7 @@ Below there is an example of an experiment with 4 projections of a cube filled w
 ![](https://github.com/marselan/simrx2/blob/refactor/result_first_refactor/png/image7.png)
 ![](https://github.com/marselan/simrx2/blob/refactor/result_first_refactor/png/image8.png)
 
-The values for the attenuation coefficient in the images vs theoretical:
+The values for the attenuation coefficient measured in the images vs theoretical:
 
 ||Measured|Theoretical|
 |-|---|---|
