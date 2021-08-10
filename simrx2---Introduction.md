@@ -11,6 +11,10 @@ Below there is an example of an experiment with 4 projections of a cube filled w
 
 The values for the attenuation coefficient in the images vs theoretical:
 
+||Measured|Theoretical|
+|-|---|---|
+|Water|0.2245 1/cm|[0.2269 1/cm](https://physics.nist.gov/PhysRefData/XrayMassCoef/ComTab/water.html)|
+
 Water: 
 Measured in the image: 0.2245 1/cm
 Theoretical: 0.2269 1/cm
