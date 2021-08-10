@@ -14,6 +14,6 @@ The values for the attenuation coefficient in the images vs theoretical:
 ||Measured|Theoretical|
 |-|---|---|
 |Water|0.2245 1/cm|[0.2269 1/cm](https://physics.nist.gov/PhysRefData/XrayMassCoef/ComTab/water.html)|
-|Silicon|1.0045 1/cm|1.0208 1/cm|
+|Silicon|1.0045 1/cm|[1.0217](https://physics.nist.gov/PhysRefData/XrayMassCoef/ElemTab/z14.html)|
 
 [![simrx2 sample simulation](https://github.com/marselan/simrx2/blob/master/misc/cube_video.jpg)](https://youtu.be/ZdYvHYo7Ff4)
