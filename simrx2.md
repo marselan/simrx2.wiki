@@ -12,10 +12,18 @@ Developed based on original PENELOPE by Francisco Manlano [3]
 
 Developed based on Malano's version, by Mariano Arselan [3]
 
+
+***
+
+
 [1, 2] Facultat de Fisica (ECM), Universitat de Barcelona, Barcelona, Spain.
 [3] Facultad de Matemática, Astronomía y Física. Universidad Nacional de Córdoba. Córdoba, Argentina.
 [4] Institut de Tecniques Energetiques, Universitat Politecnica de Catalunya. Barcelona, Spain.
 [5] Serveis Científico-Tècnics, Universitat de Barcelona. Barcelona, Spain.
+
+
+***
+
 
 # Installation instructions
 * **simrx2** is implemented in Fortran and C++. You'll need to install in you Linux distro the **gcc** tools, **g++**, **gfortran** and **MPI** compilers.
