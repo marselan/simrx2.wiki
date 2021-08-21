@@ -7,7 +7,7 @@
 
 Original PENELOPE was created by Francesc Salvat [1], José M. Fernández-Varea [2], E. Acosta [3], Josep Sempau [4] and Xavier LLovet [5].
 
-## Modification of PENDOSES
+### Modification of PENDOSES
 
 Developed based on original PENELOPE by Francisco Manlano [3]
 
