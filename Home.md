@@ -32,13 +32,13 @@ Developed based on Malano's version, by Mariano Arselan [3]
 
 
 ## Installation instructions
-* **simrx2** is implemented in Fortran and C++. You'll need to install in you Linux distro the **gcc** tools, **g++**, **gfortran** and **MPI** compilers.
+* **simrx2** is implemented in Fortran and C++. You'll need to install in you Linux distro the **gcc** tools, **g++**, **gfortran** and **[MPI](https://www.open-mpi.org/)** compilers.
 * clone the repo
 * It comes with a Makefile, so fire a '**make**' command.
 * It will generate a binary called '**simrx**'. 
 
 ## Configuring an experiment
-Before you execute the program, you have to build an experiment. You have to refer to the PENELOPE manual to learn how to configure the geometry of the sample to be scanned, and setup the materials of the bodies present in this geometry.
+Before you execute the program, you have to build an experiment. You have to refer to the [PENELOPE manual](https://www.oecd-nea.org/upload/docs/application/pdf/2019-12/nea6416-penelope.pdf) to learn how to configure the geometry of the sample to be scanned, and setup the materials of the bodies present in this geometry.
 
 Here in this repo, I included a sample geometry file called '**wcsc.geo**', which is a simple water cube of size 6 cm, and a small silicon cylinder inside the cube. You'll find the materials definitions in files **Water.pmf** and **Si.pmf**.
 
@@ -50,4 +50,4 @@ If you are executing this program in you own laptop or desktop, simply run:
 
 where N is the number of MPI processes, typically matches the number of cores you've got in your machine.
 
-In case you are planning to execute **simrx2** in a cluster of multicore processors, contact the cluster sysadmin to learn how to setup the environment and run the simulator using MPI. For example, I use to running the simulator in a cluster from the University of Córdoba, Argentina, which uses ****slurm**** as a job scheduler. 
+In case you are planning to execute **simrx2** in a cluster of multicore processors, contact the cluster sysadmin to learn how to setup the environment and run the simulator using MPI. For example, I run the simulator in a cluster from the [CCAD](https://ccad.unc.edu.ar/), the HPC data center at the University of Córdoba, Argentina, which uses ****slurm**** as a job scheduler. 
