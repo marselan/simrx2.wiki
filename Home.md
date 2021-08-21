@@ -1,16 +1,17 @@
-# Introduction
+## Introduction
 
 **simrx2** is an HPC (High Performance Computing) X-ray projection simulator based on **PENELOPE**, a particle simulator developed at the University of Barcelona. It was originally implemented in Fortran, and I extended it with a detector to capture images, i.e., image formation, and a C++ module using MPI in order to execute it in a cluster of CPUs.
 
-# Original Authors
+## Authors
+### Original Authors
 
 Original PENELOPE was created by Francesc Salvat [1], José M. Fernández-Varea [2], E. Acosta [3], Josep Sempau [4] and Xavier LLovet [5].
 
-# Modification of PENDOSES
+## Modification of PENDOSES
 
 Developed based on original PENELOPE by Francisco Manlano [3]
 
-# simrx2
+### simrx2
 
 Developed based on Malano's version, by Mariano Arselan [3]
 
@@ -30,7 +31,7 @@ Developed based on Malano's version, by Mariano Arselan [3]
 ***
 
 
-# Installation instructions
+## Installation instructions
 * **simrx2** is implemented in Fortran and C++. You'll need to install in you Linux distro the **gcc** tools, **g++**, **gfortran** and **MPI** compilers.
 * clone the repo
 * It comes with a Makefile, so fire a '**make**' command.
@@ -42,7 +43,7 @@ Before you execute the program, you have to build an experiment. You have to ref
 Here in this repo, I included a sample geometry file called '**wcsc.geo**', which is a simple water cube of size 6 cm, and a small silicon cylinder inside the cube. You'll find the materials definitions in files **Water.pmf** and **Si.pmf**.
 
 
-
+## 
 If you are executing this program in you own laptop or desktop, simply run:
    
    **mpiexec -np N simrx**
