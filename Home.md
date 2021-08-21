@@ -43,11 +43,11 @@ Before you execute the program, you have to build an experiment. You have to ref
 Here in this repo, I included a sample geometry file called '**wcsc.geo**', which is a simple water cube of size 6 cm, and a small silicon cylinder inside the cube. You'll find the materials definitions in files **Water.pmf** and **Si.pmf**.
 
 
-## 
+## Executing the simulator
 If you are executing this program in you own laptop or desktop, simply run:
    
    **mpiexec -np N simrx**
 
-where N is the number of MPI processes, tipically matches the number of cores you've got in your machine.
+where N is the number of MPI processes, typically matches the number of cores you've got in your machine.
 
 In case you are planning to execute **simrx2** in a cluster of multicore processors, contact the cluster sysadmin to learn how to setup the environment and run the simulator using MPI. For example, I use to running the simulator in a cluster from the University of Córdoba, Argentina, which uses ****slurm**** as a job scheduler. 
