@@ -48,7 +48,7 @@ Here in this repo, I included a sample geometry file called '**wcsc.geo**', whic
 ## Executing the simulator
 If you are executing this program in you own laptop or desktop, simply run:
    
-   **mpiexec -np N simrx**
+   **mpiexec -np N simrx2**
 
 where N is the number of MPI processes, typically matches the number of cores you've got in your machine.
 
