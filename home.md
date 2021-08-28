@@ -53,3 +53,5 @@ If you are executing this program in you own laptop or desktop, simply run:
 where N is the number of MPI processes, typically matches the number of cores you've got in your machine.
 
 In case you are planning to execute **simrx2** in a cluster of multicore processors, contact the cluster sysadmin to learn how to setup the environment and run the simulator using MPI. For example, I run the simulator in a cluster from the [CCAD](https://ccad.unc.edu.ar/), the HPC data center at the University of Córdoba, Argentina, which uses ****slurm**** as a job scheduler. 
+
+Output: You'll get RAW image files, named image1, image2, ... ,imageK, where K is the number of projections, as specified in the file **parameters.xml**.
