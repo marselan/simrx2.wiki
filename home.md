@@ -40,7 +40,7 @@ Developed based on Malano's version, by Mariano Arselan [3]
 * It will generate a binary called '**simrx2**'. 
 
 ## Configuring an experiment
-Before you execute the program, you have to build an experiment. You have to refer to the [PENELOPE manual](https://www.oecd-nea.org/upload/docs/application/pdf/2019-12/nea6416-penelope.pdf) to learn how to configure the geometry of the sample to be scanned, and setup the materials of the bodies present in this geometry.
+Before you execute the program, you have to build an experiment. You'll need to refer to the [PENELOPE manual](https://www.oecd-nea.org/upload/docs/application/pdf/2019-12/nea6416-penelope.pdf) to learn how to configure the geometry of the sample to be scanned, and setup the materials of the bodies present in this geometry.
 
 Here in this repo, I included a sample geometry file called '**wcsc.geo**', which is a simple water cube of size 6 cm, and a small silicon cylinder inside the cube. You'll find the materials definitions in files **Water.pmf** and **Si.pmf**.
 
