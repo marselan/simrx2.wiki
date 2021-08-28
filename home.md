@@ -35,7 +35,7 @@ Developed based on Malano's version, by Mariano Arselan [3]
 * **simrx2** is implemented in Fortran and C++. You'll need to install in you Linux distro the **gcc** tools, **g++**, **gfortran** and **[MPI](https://www.open-mpi.org/)** compilers.
 * clone the repo
 * It comes with a Makefile, so fire a '**make**' command.
-* It will generate a binary called '**simrx**'. 
+* It will generate a binary called '**simrx2**'. 
 
 ## Configuring an experiment
 Before you execute the program, you have to build an experiment. You have to refer to the [PENELOPE manual](https://www.oecd-nea.org/upload/docs/application/pdf/2019-12/nea6416-penelope.pdf) to learn how to configure the geometry of the sample to be scanned, and setup the materials of the bodies present in this geometry.
