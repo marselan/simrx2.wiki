@@ -2,7 +2,7 @@
 
 **simrx2** is an HPC (High Performance Computing) X-ray projection simulator based on **PENELOPE**, a particle simulator developed at the University of Barcelona. It was originally implemented in Fortran, and I extended it with a detector to capture images, i.e., image formation, and a C++ module using MPI in order to execute it in a cluster of CPUs.
 
-**simrx2 and PENELOPE are both open source and can be used as tools for researching in Universities and educational institutions only. They cannot be used for commercial purposes or for generating profits.**
+**simrx2 and PENELOPE are both open source and can be used as tools for researching at universities and educational institutions only. They cannot be used for commercial purposes or for generating profits.**
 
 ## Authors
 ### Original Authors
