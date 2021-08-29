@@ -11,7 +11,7 @@ Original PENELOPE was created by Francesc Salvat [1], José M. Fernández-Varea 
 
 ### simrx2
 
-Developed based on Malano's version, by Mariano Arselan [3]
+Developed based on the original version, by Mariano Arselan [3]
 
 
 ***
