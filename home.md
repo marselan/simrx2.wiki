@@ -52,7 +52,7 @@ In case you are planning to execute **simrx2** in a cluster of multicore process
 
 **Output**: You'll get RAW image files, named **image1**, **image2**, ... , **imageK**, where **K** is the number of projections, as specified in the file **parameters.xml**. Each pixel in the image is an **uint16** (unsigned integer, 16 bits), capable to represent 65536 levels of gray, although you can specify a different level resolution in the parameters file. The images are stored in column order, so if you open them using Fortran, Octave or Matlab, you'll have to transpose the images.
 
-**Conversion to PNG**: Run the **raw2png.sh** script in order to convert the RAW images to PNG files to see the results quickly. You'll need to have **Octave** installed in your system. The png images are saved in **results/png** folder.
+**Conversion to PNG**: Run the **raw2png.sh** script in order to convert the RAW images to PNG files to see the results quickly. You'll need to have **Octave** installed in your system. The png images are saved in the **results/png** folder.
 
 ## Acknoledgments
 
