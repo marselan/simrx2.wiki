@@ -9,10 +9,6 @@
 
 Original PENELOPE was created by Francesc Salvat [1], José M. Fernández-Varea [2], E. Acosta [3], Josep Sempau [4] and Xavier LLovet [5].
 
-### Modification of PENDOSES
-
-Developed based on original PENELOPE by Francisco Manlano [3]
-
 ### simrx2
 
 Developed based on Malano's version, by Mariano Arselan [3]
@@ -55,3 +51,11 @@ where N is the number of MPI processes, typically matches the number of cores yo
 In case you are planning to execute **simrx2** in a cluster of multicore processors, contact the cluster sysadmin to learn how to setup the environment and run the simulator using MPI. For example, I run the simulator in a cluster from the [CCAD](https://ccad.unc.edu.ar/), the HPC data center at the University of Córdoba, Argentina, which uses ****slurm**** as a job scheduler. 
 
 **Output**: You'll get RAW image files, named **image1**, **image2**, ... , **imageK**, where **K** is the number of projections, as specified in the file **parameters.xml**. Each pixel in the image is an **uint16** (unsigned integer, 16 bits), capable to represent 65536 levels of gray, although you can specify a different level resolution in the parameters file. The images are stored in column order, so if you open them using Fortran, Octave or Matlab, you'll have to transpose the images.
+
+**Conversion to PNG**: Run the **raw2png.sh** script in order to convert the RAW images to PNG files to see the results quickly. You'll need to have **Octave** installed in your system. The png images are saved in **results/png** folder.
+
+## Acknoledgments
+
+* To Nicolás Wolovick and Carlos Bederián, from the [CCAD](https://ccad.unc.edu.ar/), the HPC Data Center from University of Córdoba, Argentina.
+
+* To Francisco Malano, PhD, and Mauro Valente, PhD, from the [LIIFAMIRX Lab](http://liifamirx.famaf.unc.edu.ar/), the Medical Physics Laboratory, University of Córdoba, Argentina.
