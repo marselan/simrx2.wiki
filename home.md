@@ -54,7 +54,7 @@ In case you are planning to execute **simrx2** in a cluster of multicore process
 
 **Conversion to PNG**: Run the **raw2png.sh** script in order to convert the RAW images to PNG files to see the results quickly. You'll need to have **Octave** installed in your system. The png images are saved in the **results/png** folder.
 
-## Acknoledgments
+## Acknowledgments
 
 * To Nicolás Wolovick and Carlos Bederián, from the [CCAD](https://ccad.unc.edu.ar/), the HPC Data Center of University of Córdoba, Argentina.
 
