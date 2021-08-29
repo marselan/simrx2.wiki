@@ -56,6 +56,6 @@ In case you are planning to execute **simrx2** in a cluster of multicore process
 
 ## Acknoledgments
 
-* To Nicolás Wolovick and Carlos Bederián, from the [CCAD](https://ccad.unc.edu.ar/), the HPC Data Center from University of Córdoba, Argentina.
+* To Nicolás Wolovick and Carlos Bederián, from the [CCAD](https://ccad.unc.edu.ar/), the HPC Data Center of University of Córdoba, Argentina.
 
 * To Francisco Malano, PhD, and Mauro Valente, PhD, from the [LIIFAMIRX Lab](http://liifamirx.famaf.unc.edu.ar/), the Medical Physics Laboratory, University of Córdoba, Argentina.
